@@ -8,8 +8,7 @@
 * 2018-07-13
 * 2018-07-12
 * 2018-07-11
-* 2018-07-10
-* 2018-07-09
+* [2018-07-10](https://github.com/Shindongri/TIL/wiki/201807010)
 * [2018-07-08](https://github.com/Shindongri/TIL/wiki/20180708)
 * [2018-07-07](https://github.com/Shindongri/TIL/wiki/20180707)
 * [2018-07-06](https://github.com/Shindongri/TIL/wiki/20180706)
